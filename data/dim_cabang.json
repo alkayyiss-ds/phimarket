@@ -1,0 +1,26 @@
+[
+  {
+    "kode_cabang": "CABANG-039",
+    "nama_cabang": "PHI Mini Market - Makassar 01",
+    "kode_kota": "KOTA-080",
+    "nama_kota": "Makassar",
+    "kode_propinsi": "P26",
+    "nama_propinsi": "Sulawesi Selatan"
+  },
+  {
+    "kode_cabang": "CABANG-047",
+    "nama_cabang": "PHI Mini Market - Jakarta Pusat 01",
+    "kode_kota": "KOTA-046",
+    "nama_kota": "Jakarta Pusat",
+    "kode_propinsi": "P32",
+    "nama_propinsi": "DKI Jakarta"
+  },
+  {
+    "kode_cabang": "CABANG-065",
+    "nama_cabang": "PHI Mini Market - Surabaya 01",
+    "kode_kota": "KOTA-064",
+    "nama_kota": "Surabaya",
+    "kode_propinsi": "P10",
+    "nama_propinsi": "Jawa Timur"
+  }
+]

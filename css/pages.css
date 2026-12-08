@@ -1,0 +1,127 @@
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--sp-4);
+}
+
+.col-12 { grid-column: span 12; }
+.col-7 { grid-column: span 7; }
+.col-6 { grid-column: span 6; }
+.col-5 { grid-column: span 5; }
+
+/* Komposisi Jenis Legend + Chart */
+.comp-layout {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--sp-4);
+  align-items: center;
+}
+
+.comp-legend {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.comp-legend__item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  cursor: pointer;
+  padding: var(--sp-1) var(--sp-2);
+  border-radius: var(--r-kontrol);
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font: inherit;
+  color: var(--teks);
+}
+
+.comp-legend__item:hover {
+  background: var(--kertas);
+}
+
+.comp-legend__item.is-dimmed {
+  opacity: .35;
+}
+
+.comp-legend__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--r-pil);
+  flex-shrink: 0;
+}
+
+.comp-legend__name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.comp-legend__val {
+  font-size: 12px;
+  color: var(--teks-redup);
+}
+
+/* Heatmap Cabang x Bulan */
+.heatmap-wrap {
+  overflow-x: auto;
+}
+
+.heatmap-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 4px;
+  font-size: 12px;
+}
+
+.heatmap-table th {
+  font-weight: 600;
+  color: var(--teks-redup);
+  padding: var(--sp-1) var(--sp-2);
+  text-align: center;
+}
+
+.heatmap-table th:first-child {
+  text-align: left;
+  min-width: 150px;
+}
+
+.heatmap-cell {
+  border-radius: var(--r-tooltip);
+  padding: var(--sp-2) var(--sp-1);
+  text-align: center;
+  font-weight: 600;
+  min-width: 48px;
+  height: 36px;
+  cursor: default;
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: 12px;
+  color: var(--teks-redup);
+  margin-top: var(--sp-2);
+}
+
+.heatmap-scale {
+  width: 120px;
+  height: 10px;
+  border-radius: var(--r-pil);
+  background: linear-gradient(90deg, var(--daun-lembut), var(--daun));
+}
+
+@media (max-width: 1279px) {
+  .col-7,
+  .col-6,
+  .col-5 {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 767px) {
+  .comp-layout {
+    grid-template-columns: 1fr;
+  }
+}

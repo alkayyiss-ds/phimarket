@@ -1,0 +1,371 @@
+[
+  {
+    "kode_produk": "PROD-0000001",
+    "kode_item": "ITM-001",
+    "nama_produk": "bawang merah 1kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000002",
+    "kode_item": "ITM-002",
+    "nama_produk": "bawang putih 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000003",
+    "kode_item": "ITM-003",
+    "nama_produk": "buncis 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000004",
+    "kode_item": "ITM-004",
+    "nama_produk": "kacang panjang 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000005",
+    "kode_item": "ITM-005",
+    "nama_produk": "kacang hijau 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000006",
+    "kode_item": "ITM-006",
+    "nama_produk": "kentang 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000007",
+    "kode_item": "ITM-007",
+    "nama_produk": "ketimun 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000008",
+    "kode_item": "ITM-008",
+    "nama_produk": "kobis 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000009",
+    "kode_item": "ITM-009",
+    "nama_produk": "tomat 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000010",
+    "kode_item": "ITM-010",
+    "nama_produk": "ubi kayu basah 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000011",
+    "kode_item": "ITM-011",
+    "nama_produk": "ubi jalar 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000012",
+    "kode_item": "ITM-012",
+    "nama_produk": "wortel 1 kg",
+    "kode_kategori": "KTG-003",
+    "jenis": "Sayur-Sayuran",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000013",
+    "kode_item": "ITM-022",
+    "nama_produk": "susu kotak (800 ml)",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "ktk",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000014",
+    "kode_item": "ITM-023",
+    "nama_produk": "telur ayam ras 1 kg",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000015",
+    "kode_item": "ITM-023",
+    "nama_produk": "telur ayam kampung 1 kg",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000016",
+    "kode_item": "ITM-013",
+    "nama_produk": "mie instant 1 kotak (40 bungkus)",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "bks",
+    "unit": 40
+  },
+  {
+    "kode_produk": "PROD-0000017",
+    "kode_item": "ITM-014",
+    "nama_produk": "air mineral 600 ml",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "btl",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000018",
+    "kode_item": "ITM-015",
+    "nama_produk": "jus kesehatan 600 ml",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "btl",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000019",
+    "kode_item": "ITM-016",
+    "nama_produk": "nasi goreng instant (1 ons)",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "bks",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000020",
+    "kode_item": "ITM-017",
+    "nama_produk": "snack gurih 1 ons",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "ons",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000021",
+    "kode_item": "ITM-018",
+    "nama_produk": "kacang goreng 1 kg",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000022",
+    "kode_item": "ITM-019",
+    "nama_produk": "kacang mete 1 kg",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000023",
+    "kode_item": "ITM-020",
+    "nama_produk": "markisa 600 ml",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "btl",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000024",
+    "kode_item": "ITM-021",
+    "nama_produk": "bumbu fried chicken",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "bks",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000025",
+    "kode_item": "ITM-022",
+    "nama_produk": "susu kotak 1 l",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "btl",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000026",
+    "kode_item": "ITM-023",
+    "nama_produk": "minuman probiotik",
+    "kode_kategori": "KTG-002",
+    "jenis": "Makanan & Minuman",
+    "kode_satuan": "btl",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000027",
+    "kode_item": "ITM-024",
+    "nama_produk": "jeruk 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000028",
+    "kode_item": "ITM-025",
+    "nama_produk": "apel 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000029",
+    "kode_item": "ITM-026",
+    "nama_produk": "alpukat 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000030",
+    "kode_item": "ITM-027",
+    "nama_produk": "belimbing 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000031",
+    "kode_item": "ITM-028",
+    "nama_produk": "durian 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000032",
+    "kode_item": "ITM-030",
+    "nama_produk": "kelapa muda",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "buah",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000033",
+    "kode_item": "ITM-031",
+    "nama_produk": "mangga 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000034",
+    "kode_item": "ITM-032",
+    "nama_produk": "Manggis 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000035",
+    "kode_item": "ITM-033",
+    "nama_produk": "nenas 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000036",
+    "kode_item": "ITM-034",
+    "nama_produk": "nangka 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000037",
+    "kode_item": "ITM-035",
+    "nama_produk": "pepaya 1 buah",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "buah",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000038",
+    "kode_item": "ITM-036",
+    "nama_produk": "pisang 1 sisir",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "ssr",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000039",
+    "kode_item": "ITM-037",
+    "nama_produk": "rambutan 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000040",
+    "kode_item": "ITM-038",
+    "nama_produk": "salak 1 kg",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "kg",
+    "unit": 1
+  },
+  {
+    "kode_produk": "PROD-0000041",
+    "kode_item": "ITM-039",
+    "nama_produk": "semangka 1 buah",
+    "kode_kategori": "KTG-001",
+    "jenis": "Buah",
+    "kode_satuan": "buah",
+    "unit": 1
+  }
+]
