@@ -23,7 +23,7 @@ export function renderBranchCostPanel(monthly, totals, selectedMonths, colClass 
       formatPercent(m.biaya_pct, 2),
     ]),
     onRenderChart(canvas) {
-      const jeruk = readToken('--jeruk');
+      const daun = readToken('--daun');
       const hutan = readToken('--hutan');
       const garis = readToken('--garis');
       const redup = readToken('--teks-redup');
@@ -38,8 +38,10 @@ export function renderBranchCostPanel(monthly, totals, selectedMonths, colClass 
               type: 'bar',
               label: 'Biaya cabang (Rp)',
               data: active.map((m) => m.biaya),
-              backgroundColor: jeruk,
-              borderRadius: 4,
+              backgroundColor: daun,
+              borderRadius: 8,
+              borderSkipped: false,
+              barPercentage: 0.55,
               yAxisID: 'y',
               order: 2,
             },

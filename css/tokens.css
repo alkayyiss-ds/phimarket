@@ -1,38 +1,50 @@
 :root {
-  --hutan: #12372A;
-  --daun: #1F8A5B;
-  --daun-teks: #19744D;
-  --daun-pucat: #BFE3D2;
-  --daun-lembut: #E3F1EA;
-  --hpp: #9DB5AA;
+  /* Core Palette - Adapted from Reference */
+  --hutan: #0B462B;
+  --hutan-gelap: #072F1D;
+  --daun: #00B85C;
+  --daun-teks: #0E8A4B;
+  --daun-pucat: #BBD2C5;
+  --daun-lembut: #E6EFE9;
+  --lime-pil: #4ADE26;
+  --lime-teks: #083B1E;
+  --hpp: #94B0A2;
   --jeruk: #F28C28;
   --jeruk-teks: #B85C00;
-  --merah: #D64545;
-  --merah-teks: #C23B3B;
-  --biru-makanan: #2E6F95;
+  --merah: #D91E18;
+  --merah-teks: #FFFFFF;
+  --biru-makanan: #1E7A56;
 
-  --kertas: #F5F7F6;
+  /* Surfaces & Neutrals */
+  --kertas: #EAEAE8;
   --putih: #FFFFFF;
-  --garis: #E3E8E6;
-  --permukaan-pil: #E9EEEC;
-  --permukaan-tabel: #EEF3F1;
-  --teks: #1F2933;
-  --teks-redup: #5B6773;
+  --permukaan-halus: #F5F6F5;
+  --garis: #E5E7E5;
+  --permukaan-pil: #EFF1EF;
+  --permukaan-tabel: #F2F4F3;
+  --teks: #18221D;
+  --teks-redup: #6B7270;
 
-  --area-daun: rgba(31, 138, 91, .12);
+  /* Translucent & Gradient Tokens */
+  --area-daun: rgba(0, 184, 92, .12);
   --putih-08: rgba(255, 255, 255, .08);
-  --putih-12: rgba(255, 255, 255, .12);
-  --putih-16: rgba(255, 255, 255, .16);
-  --putih-20: rgba(255, 255, 255, .20);
-  --putih-75: rgba(255, 255, 255, .75);
+  --putih-12: rgba(255, 255, 255, .14);
+  --putih-16: rgba(255, 255, 255, .18);
+  --putih-20: rgba(255, 255, 255, .24);
+  --putih-75: rgba(255, 255, 255, .78);
+  --grad-hero: linear-gradient(145deg, #0E5333 0%, #07321E 100%);
+  --grad-mint: linear-gradient(180deg, #E8F0EB 0%, #B8D0C2 100%);
 
   --font: "Plus Jakarta Sans", system-ui, "Segoe UI", sans-serif;
 
-  --r-panel: 12px;
-  --r-kontrol: 8px;
+  /* Radii */
+  --r-panel: 20px;
+  --r-sidebar: 24px;
+  --r-kontrol: 10px;
   --r-pil: 999px;
-  --r-tooltip: 6px;
+  --r-tooltip: 8px;
 
+  /* Spacing */
   --sp-1: 4px;
   --sp-2: 8px;
   --sp-3: 12px;
@@ -41,10 +53,12 @@
   --sp-6: 32px;
   --sp-7: 48px;
 
-  --sidebar-w: 248px;
-  --sidebar-w-ringkas: 64px;
-  --konten-maks: 1440px;
-  --bayangan-melayang: 0 4px 16px rgba(18, 55, 42, .12);
+  /* Layout & Shadows */
+  --sidebar-w: 256px;
+  --sidebar-w-ringkas: 76px;
+  --konten-maks: 1480px;
+  --bayangan-kartu: 0 2px 12px rgba(11, 70, 43, .04);
+  --bayangan-melayang: 0 8px 24px rgba(11, 70, 43, .12);
 }
 
 *,
@@ -59,6 +73,7 @@ body {
   color: var(--teks);
   background: var(--kertas);
   font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
 }
 
 :focus-visible {

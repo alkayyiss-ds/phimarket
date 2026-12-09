@@ -1,6 +1,6 @@
 import { readToken } from '../format.js';
 
-export function renderSparkline(values) {
+export function renderSparkline(values, { hero = false } = {}) {
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
   svg.setAttribute('viewBox', '0 0 72 24');
@@ -27,8 +27,10 @@ export function renderSparkline(values) {
     pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ')
   );
   path.setAttribute('fill', 'none');
-  path.setAttribute('stroke', readToken('--daun'));
-  path.setAttribute('stroke-width', '1.5');
+  path.setAttribute('stroke', hero ? readToken('--lime-pil') : readToken('--daun'));
+  path.setAttribute('stroke-width', '1.75');
+  path.setAttribute('stroke-linecap', 'round');
+  path.setAttribute('stroke-linejoin', 'round');
   svg.appendChild(path);
 
   const last = pts[pts.length - 1];
@@ -36,7 +38,7 @@ export function renderSparkline(values) {
   dot.setAttribute('cx', last[0].toFixed(1));
   dot.setAttribute('cy', last[1].toFixed(1));
   dot.setAttribute('r', '2.5');
-  dot.setAttribute('fill', readToken('--jeruk'));
+  dot.setAttribute('fill', hero ? readToken('--putih') : readToken('--hutan'));
   svg.appendChild(dot);
 
   return svg;

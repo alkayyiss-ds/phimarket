@@ -53,13 +53,13 @@ export function renderRankingPanel({
     ]),
     onRenderChart(canvas) {
       const daun = readToken('--daun');
-      const jeruk = readToken('--jeruk');
+      const hutan = readToken('--hutan');
       const garis = readToken('--garis');
       const redup = readToken('--teks-redup');
       const font = readToken('--font');
 
       const colors = displayItems.map((it, idx) => {
-        const base = idx === 0 ? jeruk : daun;
+        const base = idx === 0 ? hutan : daun;
         if (crossFilter && crossFilter.dim === group && crossFilter.value !== it.key) {
           return withAlpha(base, 0.35);
         }
@@ -93,8 +93,8 @@ export function renderRankingPanel({
               label: metricLabel(metric),
               data: displayItems.map((it) => it[metric]),
               backgroundColor: colors,
-              borderRadius: 4,
-              barThickness: 22,
+              borderRadius: 8,
+              barThickness: 20,
             },
           ],
         },

@@ -30,9 +30,9 @@ export function wrapLabel(str, maxLen = 20) {
 }
 
 export function getJenisColor(jenis) {
-  if (jenis === 'Buah') return readToken('--daun');
-  if (jenis === 'Makanan & Minuman') return readToken('--biru-makanan');
-  return readToken('--jeruk');
+  if (jenis === 'Buah') return readToken('--hutan');
+  if (jenis === 'Makanan & Minuman') return readToken('--daun');
+  return readToken('--biru-makanan');
 }
 
 export function withAlpha(hexOrRgb, alpha) {

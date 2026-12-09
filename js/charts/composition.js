@@ -2,7 +2,7 @@ import { formatPercent, formatRupiah, formatUnit, readToken } from '../format.js
 import { compInsight } from '../insight.js';
 import { baseTooltipOptions, createChartPanel, getJenisColor, mountChart, withAlpha } from './chartHelpers.js';
 
-export function renderCompositionPanel({ byJenis, crossFilter, colClass = 'col-5', onCrossFilter }) {
+export function renderCompositionPanel({ byJenis, crossFilter, colClass = 'col-4', mint = true, onCrossFilter }) {
   const totalUnit = byJenis.reduce((s, x) => s + x.unit, 0);
   const totalPenj = byJenis.reduce((s, x) => s + x.penjualan, 0);
 
@@ -32,7 +32,7 @@ export function renderCompositionPanel({ byJenis, crossFilter, colClass = 'col-5
       });
 
       mountChart(canvas, {
-        type: 'doughnut',
+        type: 'pie',
         data: {
           labels: byJenis.map((j) => j.label),
           datasets: [
@@ -47,7 +47,6 @@ export function renderCompositionPanel({ byJenis, crossFilter, colClass = 'col-5
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          cutout: '60%',
           onClick(_evt, elements) {
             if (!elements.length || !onCrossFilter) return;
             const item = byJenis[elements[0].index];
@@ -73,7 +72,11 @@ export function renderCompositionPanel({ byJenis, crossFilter, colClass = 'col-5
     },
   });
 
-  // Replace chart-wrap layout with side-by-side legend + doughnut
+  if (mint) {
+    panel.classList.add('panel--mint');
+  }
+
+  // Stacked "Product Statistic" layout: Pie chart on top, category rows below
   const chartWrap = panel.querySelector('.chart-wrap');
   const compLayout = document.createElement('div');
   compLayout.className = 'comp-layout';
@@ -93,27 +96,35 @@ export function renderCompositionPanel({ byJenis, crossFilter, colClass = 'col-5
       if (onCrossFilter) onCrossFilter({ dim: 'jenis', value: j.key, label: j.label });
     });
 
+    const left = document.createElement('div');
+    left.className = 'comp-legend__left';
     const dot = document.createElement('span');
     dot.className = 'comp-legend__dot';
     dot.style.background = getJenisColor(j.key);
-
-    const textBox = document.createElement('div');
-    const nameEl = document.createElement('div');
+    const nameEl = document.createElement('span');
     nameEl.className = 'comp-legend__name';
-    nameEl.textContent = `${j.label} (${formatPercent(pctUnit, 1)} unit)`;
-    const valEl = document.createElement('div');
-    valEl.className = 'comp-legend__val';
-    valEl.textContent = `${formatRupiah(j.penjualan)} (${formatPercent(pctPenj, 1)} penjualan)`;
-    textBox.append(nameEl, valEl);
+    nameEl.textContent = j.label;
+    left.append(dot, nameEl);
 
-    btn.append(dot, textBox);
+    const right = document.createElement('div');
+    right.className = 'comp-legend__right';
+    const valEl = document.createElement('span');
+    valEl.className = 'comp-legend__val';
+    valEl.textContent = formatRupiah(j.penjualan);
+    const pillEl = document.createElement('span');
+    pillEl.className = 'comp-legend__pill';
+    pillEl.textContent = formatPercent(pctUnit, 1);
+    pillEl.title = `${formatPercent(pctPenj, 1)} dari penjualan`;
+    right.append(valEl, pillEl);
+
+    btn.append(left, right);
     legend.appendChild(btn);
   });
 
-  chartWrap.style.height = '220px';
-  chartWrap.style.width = '220px';
+  chartWrap.style.height = '190px';
+  chartWrap.style.width = '190px';
   chartWrap.parentNode.insertBefore(compLayout, chartWrap);
-  compLayout.append(legend, chartWrap);
+  compLayout.append(chartWrap, legend);
 
   return panel;
 }
